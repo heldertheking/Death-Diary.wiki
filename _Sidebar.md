@@ -1,4 +1,4 @@
-**Death Diary**
+## Death Diary
 
 - [Home](Home)
 - [How It Works](How-It-Works)
