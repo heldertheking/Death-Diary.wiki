@@ -1,5 +1,3 @@
-# How It Works
-
 Death Diary only **observes**. It never changes drops, gameplay or the death mechanics, and it is not required on the server.
 
 ## Overview
