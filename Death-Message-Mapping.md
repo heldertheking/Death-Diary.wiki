@@ -1,5 +1,3 @@
-# Death Message Mapping
-
 Every tombstone icon in the diary is chosen from the entry's `cause` (the translation key of the death message) using a JSON mapping file.
 
 **File:** `assets/deathdiary/tombstone/mappings.json`
