@@ -1,5 +1,3 @@
-# Adding Tombstones
-
 Tombstones are GUI sprites rendered at **48 x 72 pixels** on each diary card.
 
 ## Location and naming
