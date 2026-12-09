@@ -1,5 +1,3 @@
-# Resource Packs and Modpacks
-
 Because mappings and sprites are plain resources, you can extend Death Diary without modifying the mod.
 
 ## Pack layout
