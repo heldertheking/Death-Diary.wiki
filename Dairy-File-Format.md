@@ -1,5 +1,3 @@
-# Diary File Format
-
 ## Location
 
 `DiarySession` picks one JSON file per world/server:
