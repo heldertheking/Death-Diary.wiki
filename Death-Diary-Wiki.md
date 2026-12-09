@@ -1,5 +1,3 @@
-# Death Diary Wiki
-
 Death Diary is a **client-side NeoForge mod** that records every death in an illustrated journal: cause, coordinates, dimension, timestamp, full inventory, and a 3D preview of your character.
 
 ## Pages
